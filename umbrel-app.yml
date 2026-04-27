@@ -1,0 +1,12 @@
+manifestVersion: 1
+id: steampunk-dashboard
+name: "Steampunk Dashboard"
+version: "1.0.0"
+tagline: "Retro-futuristic node UI"
+description: "A custom steampunk-themed dashboard for monitoring your Bitcoin node."
+developer: "Your Name"
+website: "https://github.com"
+dependencies:
+  - bitcoin
+port: 8080
+desktopIcon: true
